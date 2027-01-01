@@ -1,18 +1,18 @@
 # Visiteur critique
 
-Tu donnes l'adresse de ton site ou de ton jeu web à Claude. Un visiteur exigeant et maladroit teste tout, puis te dit quoi corriger. Il ne modifie rien.
+Tu donnes l'adresse de ton site ou de ton jeu web à Claude ou à Codex. Un visiteur exigeant et maladroit teste tout, puis te dit quoi corriger. Il ne modifie rien.
 
-## Installer avec Claude
+## Installer avec Claude ou Codex
 
-Ouvre [Claude Code](https://claude.com/claude-code) sur ton ordinateur et colle ceci :
+Ouvre [Claude Code](https://claude.com/claude-code) ou [Codex](https://developers.openai.com/codex) sur ton ordinateur et colle ceci :
 
-> Installe-moi https://github.com/HakuKibo/visiteur-critique. Si Git manque, installe-le d'abord depuis la source officielle, avec mon accord. Clone le dépôt, puis suis son CLAUDE.md pour tout installer.
+> Installe-moi https://github.com/HakuKibo/visiteur-critique. Si Git manque, installe-le d'abord depuis la source officielle, avec mon accord. Clone le dépôt, puis suis son INSTALLER.md pour tout installer.
 
-Claude vérifie ce qui manque, demande ton accord, installe Node.js et le reste, puis contrôle que tout marche.
+Il vérifie ce qui manque, demande ton accord, installe Node.js et le reste, puis contrôle que tout marche.
 
 ## Installer à la main
 
-Il faut [Git](https://git-scm.com/downloads), [Node.js](https://nodejs.org/en/download) 22 ou plus et Claude Code.
+Il faut [Git](https://git-scm.com/downloads), [Node.js](https://nodejs.org/en/download) 22 ou plus, et Claude Code ou Codex.
 
 ```
 git clone https://github.com/HakuKibo/visiteur-critique
@@ -24,11 +24,16 @@ npm run verifier
 
 ## Utiliser
 
-Ouvre Claude Code dans ce dossier et écris :
+Ouvre Claude Code ou Codex dans ce dossier et écris :
 
-> /visiteur-critique https://mon-site.fr
+| Outil | Commande |
+| --- | --- |
+| Claude Code | `/visiteur-critique https://mon-site.fr` |
+| Codex | `$visiteur-critique https://mon-site.fr` |
 
-Pour un jeu, c'est la même commande. Claude y joue coup par coup, sur ordinateur et sur mobile.
+Pas encore testé en entier dans Codex. Il peut te demander l'accès à Internet pour visiter le site : c'est normal. Si tu l'essaies, dis-nous ce qui bloque dans les [issues](https://github.com/HakuKibo/visiteur-critique/issues).
+
+Pour un jeu, c'est la même commande. L'IA y joue coup par coup, sur ordinateur et sur mobile.
 
 ## Ce que tu obtiens
 
@@ -56,7 +61,7 @@ Les envois de formulaires sont bloqués avant de quitter le navigateur. Les bout
 
 - Les archétypes sont des hypothèses d'une IA. Fais confirmer par 3 vraies personnes.
 - Les pages derrière une connexion ne sont pas testées.
-- Dans un jeu, Claude regarde des photos entre deux coups : il juge mal les réflexes, le son et la difficulté.
+- Dans un jeu, l'IA regarde des photos entre deux coups : il juge mal les réflexes, le son et la difficulté.
 - Un site construit entièrement en JavaScript peut donner un plan incomplet.
 
 ## Origine
