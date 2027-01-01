@@ -62,3 +62,7 @@ Les envois de formulaires sont bloqués avant de quitter le navigateur. Les bout
 ## Origine
 
 Idée inspirée d'un skill partagé sur Instagram, qui simulait 100 visiteurs. Méthode, script et textes réécrits.
+
+## Licence
+
+MIT avec Commons Clause : tu peux utiliser l'outil, y compris dans ton entreprise, et vendre tes rapports, mais pas revendre l'outil. Le texte complet est dans [LICENSE](LICENSE).
