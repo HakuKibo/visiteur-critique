@@ -5,7 +5,8 @@
   "description": "Skill Claude Code : un visiteur critique qui teste tout sur un site.",
   "scripts": {
     "tester": "node outil/tester.js",
-    "verifier": "node outil/verifier.js"
+    "verifier": "node outil/verifier.js",
+    "test": "node --test tests/jouer.test.js"
   },
   "engines": {
     "node": ">=22"

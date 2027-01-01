@@ -1,0 +1,13 @@
+<!doctype html><html lang="fr"><meta charset="utf-8"><title>Jeu d'essai</title>
+<body style="margin:0;text-align:center"><button id="go">Jouer</button><div style="position:relative"><button>Caché</button><div style="position:absolute;inset:0;background:#fff"></div></div><p id="etat">accueil</p><canvas id="c" width="300" height="300" style="background:#eee;touch-action:none"></canvas>
+<script>
+// Petit jeu pour tester outil/jouer.js : un carré à déplacer, un envoi de score, un plantage voulu sur R.
+let x = 140, marche = false
+const etat = t => { document.getElementById('etat').textContent = t }
+document.getElementById('go').onclick = () => { marche = true; etat('en jeu'); fetch('/score', { method: 'POST' }).catch(() => {}) }
+addEventListener('keydown', e => { if (!marche) return; if (e.code === 'ArrowRight') x += 20; if (e.code === 'KeyR') throw new Error('plantage voulu'); etat('x=' + x) })
+document.addEventListener('visibilitychange', () => { if (document.hidden) etat('pause') })
+const c = document.getElementById('c'); let d = null
+c.onpointerdown = e => { d = e.clientX }; c.onpointerup = e => { if (d !== null) etat('glisse=' + Math.round(e.clientX - d)) }
+;(function boucle() { const g = c.getContext('2d'); g.clearRect(0, 0, 300, 300); g.fillRect(x, 140, 20, 20); requestAnimationFrame(boucle) })()
+</script></body></html>
