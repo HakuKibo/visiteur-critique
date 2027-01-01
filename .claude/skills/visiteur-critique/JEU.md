@@ -16,6 +16,10 @@ Fais de même sans `--mobile`, dans un autre dossier. `node outil/jouer.js` seul
 
 Les envois vers le serveur sont bloqués, mais pas les connexions en direct (websocket). Si `ennuis` en signale une, d'autres joueurs peuvent te voir : arrête-toi si le jeu n'est pas à la personne.
 
+## Le genre d'abord
+
+Avant de critiquer, nomme le genre du jeu et ce qu'il promet, puis juge-le selon ce genre. Ne reproche pas à un jeu d'être ce qu'il veut être. Par exemple, dans un jeu AFK, l'équipe avance seule et le joueur fait peu : c'est voulu. Regarde plutôt si les petites actions sont claires et utiles, si le retour après une absence donne envie, et si rien ne bloque quand on ne touche à rien. Si le genre n'est pas clair, c'est déjà une remarque.
+
 ## Ce qu'il faut vérifier
 
 1. La première minute : but compris, commandes comprises, temps avant la première action amusante.
