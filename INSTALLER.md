@@ -1,4 +1,4 @@
-# Guide d'installation, à suivre par Claude
+# Guide d'installation, à suivre par Claude ou Codex
 
 Tu installes ce dépôt pour quelqu'un qui n'est pas forcément à l'aise avec un terminal. Parle simplement, une étape à la fois, et fais les commandes toi-même.
 
@@ -33,7 +33,7 @@ Après une installation, le terminal ouvert ne voit pas encore le nouveau progra
 $env:Path = [Environment]::GetEnvironmentVariable('Path','Machine') + ';' + [Environment]::GetEnvironmentVariable('Path','User')
 ```
 
-Si ça ne suffit pas, demande de fermer puis de rouvrir Claude Code.
+Si ça ne suffit pas, demande de fermer puis de rouvrir Claude Code ou Codex.
 
 ## 3. Récupérer le dépôt
 
@@ -43,7 +43,7 @@ Si tu n'es pas déjà dedans :
 git clone https://github.com/HakuKibo/visiteur-critique
 ```
 
-Si GitHub répond « Repository not found », la personne n'est pas connectée ou n'a pas accès. Sous Windows, une fenêtre de connexion s'ouvre pendant le clone. Ailleurs, propose GitHub CLI : `gh auth login`, puis `gh repo clone HakuKibo/visiteur-critique`.
+Le dépôt est public : aucune connexion à GitHub n'est nécessaire.
 
 ## 4. Installer l'outil
 
@@ -66,6 +66,6 @@ Tout doit être marqué « ok ». Sinon, corrige la ligne en échec et relance.
 
 ## 6. Finir
 
-Dis en deux phrases que c'est prêt, et comment s'en servir : ouvrir Claude Code dans le dossier `visiteur-critique`, puis écrire `/visiteur-critique https://mon-site.fr`.
+Dis en deux phrases que c'est prêt, et comment s'en servir : ouvrir le dossier `visiteur-critique`, puis écrire `/visiteur-critique https://mon-site.fr` dans Claude Code, ou `$visiteur-critique https://mon-site.fr` dans Codex.
 
 Propose de lancer un premier test tout de suite. Si la commande n'est pas encore reconnue, suis directement `.claude/skills/visiteur-critique/SKILL.md`.
