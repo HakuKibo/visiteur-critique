@@ -2,15 +2,24 @@
 
 Tu donnes l'adresse de ton site à Claude. Un visiteur exigeant et maladroit teste tout, puis te dit quoi corriger. Il ne modifie rien.
 
-## Installer
+## Installer avec Claude
 
-Il faut Node.js 20 ou plus et [Claude Code](https://claude.com/claude-code).
+Ouvre [Claude Code](https://claude.com/claude-code) sur ton ordinateur et colle ceci :
+
+> Installe-moi https://github.com/HakuKibo/visiteur-critique. Si Git manque, installe-le d'abord depuis la source officielle, avec mon accord. Clone le dépôt, puis suis son CLAUDE.md pour tout installer.
+
+Claude vérifie ce qui manque, demande ton accord, installe Node.js et le reste, puis contrôle que tout marche.
+
+## Installer à la main
+
+Il faut [Git](https://git-scm.com/downloads), [Node.js](https://nodejs.org/en/download) 22 ou plus et Claude Code.
 
 ```
 git clone https://github.com/HakuKibo/visiteur-critique
 cd visiteur-critique
 npm install
 npx playwright install chromium
+npm run verifier
 ```
 
 ## Utiliser

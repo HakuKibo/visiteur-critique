@@ -17,7 +17,7 @@ Lance la visite depuis la racine du dépôt `visiteur-critique` :
 node outil/tester.js <url> rapports/<nom-du-site>
 ```
 
-Si Playwright manque : `npm install && npx playwright install chromium`, au même endroit.
+Si quelque chose manque (Node.js, Playwright, navigateur), suis `INSTALLER.md` à la racine du dépôt, puis reprends ici.
 
 Ouvre d'abord `mobile-ecran1.png` et `desktop-ecran1.png`, et rien d'autre. Écris aussitôt tes réponses, sans les changer ensuite :
 - c'est quoi, ce site ?
