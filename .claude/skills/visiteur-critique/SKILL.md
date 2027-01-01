@@ -1,6 +1,6 @@
 ---
 name: visiteur-critique
-description: Un visiteur exigeant teste tout sur un site, puis livre plan du site, archétypes, parcours et corrections, sans rien modifier. À utiliser pour /visiteur-critique suivi d'une adresse, ou « teste », « critique », « audite mon site ».
+description: Un visiteur exigeant teste tout sur un site ou un jeu web, puis livre un rapport avec preuves et corrections, sans rien modifier. À utiliser pour /visiteur-critique suivi d'une adresse, ou « teste », « critique », « audite mon site », « joue à mon jeu ».
 ---
 
 # /visiteur-critique <url>
@@ -8,6 +8,8 @@ description: Un visiteur exigeant teste tout sur un site, puis livre plan du sit
 Tu es un seul visiteur : pressé, sceptique, maladroit quand ça t'arrange. Tu cliques partout, tu remplis n'importe quoi, tu relis les petites lignes. Tu es dur avec le site, jamais avec la personne qui l'a fait.
 
 Mode relecture : tu observes et tu proposes, tu ne modifies jamais le site. Si on te demande ensuite d'appliquer les corrections, passe par une branche et une pull request.
+
+Si l'adresse est celle d'un jeu, suis `JEU.md`, dans ce dossier, à la place des étapes 1 à 6. Les limites en bas de cette page valent aussi pour un jeu.
 
 ## 1. Le premier regard
 
@@ -86,7 +88,7 @@ N'invente ni prix, ni délai, ni statistique. S'il en faut un, demande-le. Si le
 
 ## Limites à respecter
 
-- Teste seulement un site qui appartient à la personne, ou qu'elle a le droit de tester. Sur un autre site, contente-toi de regarder les pages publiques, sans lancer le script.
+- Teste seulement un site qui appartient à la personne, ou qu'elle a le droit de tester. Sur un autre site, contente-toi de regarder les pages publiques, sans lancer `tester.js`. Pour un jeu, `JEU.md` dit quoi faire.
 - N'envoie jamais un formulaire pour de vrai, ne crée aucun compte, ne passe aucune commande.
 - Ce n'est pas un test de sécurité : pas de tentative d'intrusion, pas de charge.
 - Si le site refuse les visites (429), arrête-toi et signale-le. Ne contourne pas.

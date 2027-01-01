@@ -1,6 +1,6 @@
 # Visiteur critique
 
-Tu donnes l'adresse de ton site à Claude. Un visiteur exigeant et maladroit teste tout, puis te dit quoi corriger. Il ne modifie rien.
+Tu donnes l'adresse de ton site ou de ton jeu web à Claude. Un visiteur exigeant et maladroit teste tout, puis te dit quoi corriger. Il ne modifie rien.
 
 ## Installer avec Claude
 
@@ -28,6 +28,8 @@ Ouvre Claude Code dans ce dossier et écris :
 
 > /visiteur-critique https://mon-site.fr
 
+Pour un jeu, c'est la même commande. Claude y joue coup par coup, sur ordinateur et sur mobile.
+
 ## Ce que tu obtiens
 
 Dans `rapports/nom-du-site/` :
@@ -37,6 +39,8 @@ Dans `rapports/nom-du-site/` :
 | `rapport.md` | verdict, corrections, plan du site, archétypes et parcours |
 | `mobile-*.png`, `desktop-*.png` | les captures qui servent de preuve |
 | `releve.json` | tout ce que la visite a mesuré |
+
+Pour un jeu, tu obtiens `rapport.md` et une capture numérotée par coup joué.
 
 Un exemple complet : [exemples/portfolio.md](exemples/portfolio.md).
 
@@ -52,6 +56,7 @@ Les envois de formulaires sont bloqués avant de quitter le navigateur. Les bout
 
 - Les archétypes sont des hypothèses d'une IA. Fais confirmer par 3 vraies personnes.
 - Les pages derrière une connexion ne sont pas testées.
+- Dans un jeu, Claude regarde des photos entre deux coups : il juge mal les réflexes, le son et la difficulté.
 - Un site construit entièrement en JavaScript peut donner un plan incomplet.
 
 ## Origine
